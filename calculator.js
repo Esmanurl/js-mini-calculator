@@ -1,6 +1,6 @@
 // --- Bahşiş hesaplayıcı ---
 const billInput = "200";
-const tipInput = "15";
+const tipInput = "20";
 
 const bill = Number(billInput);
 const tipPercent = Number(tipInput);
