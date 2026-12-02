@@ -4,8 +4,8 @@ A small JavaScript project that contains two tools: a tip calculator and a km-to
 
 ## What it does
 
-- Tip calculator: ___ (hesap tutarı ve bahşiş yüzdesinden ne hesaplıyor?)
-- Unit converter: ___ (kilometreyi mile çevirip ne yazdırıyor?)
+- Tip calculator: The tip calculator takes a bill amount and a tip percentage, then calculates the tip and the total. tip = bill \* percent / 100, total = bill + tip
+- Unit converter: The unit converter takes a distance in kilometers and converts it into miles.
 
 ## How to run
 
@@ -14,5 +14,5 @@ A small JavaScript project that contains two tools: a tip calculator and a km-to
 
 ## What I learned
 
-- ___ (bu projeden öğrendiğin bir şey, örneğin form değerlerinin string gelmesi)
-- ___ (bir şey daha)
+- Values from forms are strings, so I convert them with 'Number()' before calculating.
+- git commit saves changes on my computer, and git push sends them to GitHub.
