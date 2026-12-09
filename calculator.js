@@ -1,3 +1,11 @@
+function calculateTip(bill, percent) {
+  return (bill * percent) / 100;
+}
+
+function kmToMiles(km) {
+  return km * 0.621371;
+}
+
 // --- Bahşiş hesaplayıcı ---
 const billInput = "200";
 const tipInput = "20";
@@ -5,7 +13,7 @@ const tipInput = "20";
 const bill = Number(billInput);
 const tipPercent = Number(tipInput);
 
-const tipAmount = (bill * tipPercent) / 100;
+const tipAmount = calculateTip(bill, tipPercent);
 const total = bill + tipAmount;
 
 console.log("Bahşiş: " + tipAmount + " TL");
@@ -23,11 +31,18 @@ console.log("--- Birim çevirici ---");
 
 // --- Birim çevirici ---
 const kmInput = "5";
-const KM_TO_MILE = 0.621371;
 
 const maxKm = Number(kmInput);
 
 for (let km = 1; km <= maxKm; km++) {
-  const miles = km * KM_TO_MILE;
+  const miles = kmToMiles(km);
   console.log(km + " km = " + miles.toFixed(2) + " mil");
+}
+
+function calculateTip(bill, percent) {
+  return (bill * percent) / 100;
+}
+
+function kmToMiles(km) {
+  return km * 0.621371;
 }
